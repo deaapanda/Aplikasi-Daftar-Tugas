@@ -1,0 +1,29 @@
+# ANGGOTA A (Fitur)
+
+daftar_tugas = []
+
+def tambah_tugas(judul):
+    tugas = {
+        "judul": judul,
+        "selesai": False
+    }
+
+    daftar_tugas.append(tugas)
+
+    print("Tugas berhasil ditambahkan!")
+
+def tampilkan_tugas():
+    print("\n=== DAFTAR TUGAS ===")
+
+    if len(daftar_tugas) == 0:
+        print("Belum ada tugas.")
+        return
+
+    for nomor, tugas in enumerate(daftar_tugas, start=1):
+
+        if tugas["selesai"]:
+            status = "Selesai"
+        else:
+            status = "Belum selesai"
+
+        print(f"{nomor}. {tugas['judul']} - {status}")
