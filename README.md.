@@ -1,0 +1,28 @@
+Aplikasi Daftar Tugas
+
+Deskripsi
+
+Aplikasi Daftar Tugas merupakan program sederhana berbasis Python yang digunakan untuk mengelola daftar pekerjaan atau tugas.
+
+Fitur
+
+1. Menambahkan tugas baru.
+2. Menampilkan daftar tugas.
+3. Menandai tugas yang sudah selesai.
+4. Memvalidasi judul tugas agar tidak kosong.
+
+Teknologi
+
+- Bahasa pemrograman Python
+- GitHub untuk penyimpanan dan pengelolaan kode.
+
+Cara Menjalankan
+
+1. Pastikan Python sudah terpasang.
+2. Buka file "Aplikasi_Daftar_Tugas.py".
+3. Jalankan program menggunakan Python.
+
+Anggota
+
+- Anggota A: Fitur tambah dan tampilkan tugas.
+- Anggota B: Validasi judul dan tandai tugas selesai.
