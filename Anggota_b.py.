@@ -1,0 +1,26 @@
+# ANGGOTA B (Validasi)
+
+def validasi_judul(judul):
+    if judul.strip() == "":
+        return False
+    return True
+
+def tandai_selesai(daftar_tugas):
+    if len(daftar_tugas) == 0:
+        print("Belum ada tugas untuk ditandai.")
+        return
+
+    print("\n=== PILIH TUGAS ===")
+    for nomor, tugas in enumerate(daftar_tugas, start=1):
+        print(f"{nomor}. {tugas['judul']}")
+
+    try:
+        nomor = int(input("Pilih nomor tugas: "))
+
+        if 1 <= nomor <= len(daftar_tugas):
+            daftar_tugas[nomor - 1]["selesai"] = True
+            print("Tugas berhasil diselesaikan!")
+        else:
+            print("Nomor tugas tidak ditemukan.")
+    except ValueError:
+        print("Masukkan angka yang valid!")
